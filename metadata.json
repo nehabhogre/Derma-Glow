@@ -1,0 +1,6 @@
+{
+  "name": "Derma Glow Skin Clinic",
+  "description": "Bespoke dermatology and aesthetic skin clinic in Baner, Pune. Explore personalized treatments, clinic gallery, specialist profile, and online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
