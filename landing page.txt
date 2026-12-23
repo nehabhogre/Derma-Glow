@@ -1,0 +1,1121 @@
+You are an expert conversion-focused UI/UX designer, frontend developer and full-stack developer.
+
+I want you to create a PREMIUM, HIGH-CONVERTING landing page for my educational brand:
+
+BRAND:
+Laxman Digital Academy
+
+MASTER CLASS:
+WordPress + AI Master Class
+
+PRICE:
+₹399 only
+
+LANGUAGE:
+The master class will be taught in Hindi/Hinglish.
+The landing page should use simple, convincing Hinglish/English so Indian beginners can easily understand it.
+
+IMPORTANT:
+I have attached a reference landing-page screenshot. Use the attached screenshot as VISUAL INSPIRATION for layout hierarchy, premium spacing, cards, typography, testimonial presentation, CTA sections, package/card styling, navigation and overall visual polish.
+
+DO NOT COPY the design exactly.
+Create a UNIQUE design specifically for Laxman Digital Academy.
+
+==================================================
+MAIN GOAL
+==================================================
+
+The ONLY primary business goal of this landing page is:
+
+1. Get visitors interested in the WordPress + AI Master Class
+2. Capture their lead details
+3. Take payment of ₹399
+4. Verify successful payment securely
+5. Store the lead/payment information in Google Sheets
+6. Show a professional success/confirmation screen after successful payment
+
+The landing page must be designed around the AIDA framework:
+
+A — Attention
+I — Interest
+D — Desire
+A — Action
+
+Every section should move the visitor toward registration and payment.
+
+==================================================
+TARGET AUDIENCE
+==================================================
+
+Target audience:
+
+- Beginners who know nothing about WordPress
+- Students
+- Freelancers
+- Digital marketing beginners
+- Small business owners
+- Job seekers
+- People who want to learn website creation
+- People who want to use AI to build websites faster
+- People who want to start freelancing
+- Existing digital marketers who want practical WordPress skills
+
+IMPORTANT MESSAGE:
+
+"WordPress nahi aata? Koi problem nahi."
+
+Even complete beginners can join this master class.
+
+==================================================
+MASTER CLASS OFFER
+==================================================
+
+Create a strong hero section.
+
+Main headline should communicate:
+
+"WordPress + AI Master Class"
+
+Possible supporting headline:
+
+"2 Hours Mein AI Ki Help Se Professional Business Website Banana Sikho"
+
+Create several headline variations internally and choose the strongest conversion-focused version.
+
+Mention:
+
+2-Hour Live Practical Master Class
+
+Learn in Hindi/Hinglish
+
+Beginner Friendly
+
+₹399 Only
+
+No Prior WordPress Knowledge Required
+
+Use strong CTA:
+
+"Join Master Class – ₹399"
+
+Secondary CTA:
+
+"See What You'll Learn"
+
+The hero section should immediately communicate:
+WHAT + FOR WHOM + RESULT + PRICE + CTA.
+
+==================================================
+HERO DESIGN
+==================================================
+
+Create a premium modern educational/technology design.
+
+Use:
+- White background
+- Deep navy/blue
+- Bright blue accents
+- Small yellow/golden highlights
+- Soft gradients
+- Premium cards
+- Subtle shadows
+- Rounded corners
+- Modern typography
+- Clean whitespace
+- Professional icons
+- Small decorative AI/WordPress visual elements
+
+Avoid:
+- Cheap-looking course designs
+- Excessive gradients
+- Too many colors
+- Generic AI-generated illustrations
+- Overloaded text
+- Fake urgency
+- Fake countdown timers
+- Fake student numbers
+
+The design should feel like a premium professional academy, not a generic coaching website.
+
+==================================================
+TRUST BAR
+==================================================
+
+Immediately below hero create a trust section:
+
+"Built for beginners. Taught practically. Focused on real-world skills."
+
+Add small trust points:
+
+✓ Hindi/Hinglish Training
+✓ Live Practical Learning
+✓ Beginner Friendly
+✓ AI-Powered Workflow
+✓ Website Hosting Setup
+✓ Forms + Email + Google Sheets
+✓ Tracking Setup
+
+==================================================
+PROBLEM / ATTENTION SECTION
+==================================================
+
+Create a section addressing beginner problems.
+
+Headline:
+
+"Website Banana Hai, Lekin Start Kahan Se Kare?"
+
+Use cards such as:
+
+"I don't know WordPress"
+
+"I don't know coding"
+
+"I don't know how to design a professional website"
+
+"I don't know how to connect forms"
+
+"I don't know how to host my website"
+
+"I don't know how to install tracking"
+
+"I don't know how to use AI for website creation"
+
+Then transition:
+
+"Is master class mein hum step-by-step practical workflow follow karenge."
+
+==================================================
+WHAT YOU WILL LEARN
+==================================================
+
+Create a premium curriculum section.
+
+Headline:
+
+"What Will You Learn in 2 Hours?"
+
+Create a visual timeline/module layout.
+
+MODULE 01
+WordPress + Website Basics
+
+- WordPress ka basic introduction
+- Website structure samajhna
+- Business website planning
+- Domain + hosting ka basic concept
+
+MODULE 02
+Create a Professional Business Website with AI
+
+- AI ka use karke website planning
+- Website content generation
+- Professional page structure
+- Homepage creation
+- About / Services / Contact sections
+- Mobile responsive design
+
+MODULE 03
+Create a High-Converting Landing Page with AI
+
+- Landing page structure
+- Hero section
+- CTA
+- Lead capture sections
+- Trust elements
+- Conversion-focused layout
+
+MODULE 04
+Host Your Website on Your Own Server
+
+- Website ko server/hosting par upload karna
+- Domain connect karna
+- Basic hosting setup
+- Website live karna
+
+MODULE 05
+Form + Email Integration
+
+- Contact/lead form create karna
+- Form submission setup
+- Email notification
+- Lead receive karna
+
+MODULE 06
+Connect Google Sheets
+
+- Form submissions ko Google Sheets me save karna
+- Lead management
+- Basic automation workflow
+
+MODULE 07
+Tracking Codes
+
+- Google Analytics / tracking basics
+- Google Tag Manager/tracking concept
+- Meta Pixel / marketing tracking concept
+- Website par tracking codes ka practical placement
+
+IMPORTANT:
+Do not claim that advanced topics will be taught deeply if they cannot realistically fit into 2 hours.
+Clearly position this as a practical master class / introduction with live implementation.
+
+==================================================
+KEY OUTCOME SECTION
+==================================================
+
+Create a visually strong section:
+
+"2 Hours Ke Baad Aap Kya Kar Paoge?"
+
+Show outcome cards:
+
+✓ AI ki help se website create karna
+✓ Professional business website structure banana
+✓ Landing page create karna
+✓ Website ko hosting/server par live karna
+✓ Lead form connect karna
+✓ Email notifications setup karna
+✓ Google Sheets se leads collect karna
+✓ Basic tracking codes install karna
+✓ AI ko website workflow mein use karna
+
+Add:
+
+"Goal is not just theory.
+You will understand the complete workflow from idea → website → hosting → leads → tracking."
+
+==================================================
+BEGINNER FRIENDLY SECTION
+==================================================
+
+Make this section highly visible.
+
+Headline:
+
+"WordPress Nahi Aata? Tab Bhi Join Kar Sakte Ho."
+
+Copy:
+
+"Bilkul beginner ho?
+Coding nahi aati?
+WordPress pehli baar use kar rahe ho?
+
+No problem.
+
+This master class is designed to explain the complete process in a simple, practical and beginner-friendly way."
+
+Add visual:
+
+NO CODING EXPERIENCE REQUIRED
+
+==================================================
+MENTOR SECTION
+==================================================
+
+Create a premium mentor profile section.
+
+MENTOR:
+
+Laxman
+
+Title:
+
+"WordPress Expert & Digital Marketing Trainer"
+
+Use these factual credentials:
+
+- Trained 600+ students
+- 4+ years of practical experience
+- Working with NGO & Government projects
+- WordPress & Digital Marketing Trainer
+- Practical experience in website creation, SEO, digital marketing and AI-powered workflows
+
+Do NOT exaggerate or invent credentials.
+
+Add a professional mentor photo placeholder that I can replace later.
+
+Mentor positioning copy:
+
+"Learn from someone who works with these skills in real-world projects and trains students through practical implementation."
+
+CTA:
+
+"Learn With Laxman – ₹399"
+
+==================================================
+STUDENT TESTIMONIALS
+==================================================
+
+Create a premium testimonial section.
+
+IMPORTANT:
+DO NOT INVENT FAKE TESTIMONIALS.
+
+I will provide real student testimonials later.
+
+For now create 3-4 realistic-looking testimonial placeholders with clearly editable content:
+
+Student Name
+Course / Batch
+Student Role
+Testimonial
+Photo placeholder
+
+The section should communicate:
+
+"Students Who Learned. Students Who Are Growing."
+
+Testimonials can highlight real outcomes such as:
+- Getting jobs
+- Improving practical skills
+- Building websites
+- Starting freelance work
+- Becoming more confident with digital marketing
+
+But ONLY use claims that I provide.
+
+Make testimonials easy to edit from one data/config section.
+
+==================================================
+SOCIAL PROOF
+==================================================
+
+Create a clean stats section:
+
+600+
+Students Trained
+
+4+
+Years Experience
+
+WordPress + Digital Marketing
+Practical Training
+
+NGO + Government
+Project Experience
+
+Do not add fake statistics such as:
+10,000 students
+100+ projects
+500+ clients
+etc.
+
+==================================================
+WHY THIS MASTER CLASS
+==================================================
+
+Create a comparison-style section.
+
+"Why This Master Class?"
+
+Use:
+
+✓ Practical learning
+✓ Beginner friendly
+✓ Hindi/Hinglish explanation
+✓ AI-powered workflow
+✓ Website creation
+✓ Landing page creation
+✓ Hosting setup
+✓ Form + email integration
+✓ Google Sheets integration
+✓ Tracking setup
+✓ Affordable ₹399 entry price
+
+Avoid attacking other courses or making unverifiable claims.
+
+==================================================
+OFFER SECTION
+==================================================
+
+Create a strong pricing card.
+
+Badge:
+
+LIMITED MASTER CLASS PRICE
+
+Main:
+
+₹399
+
+Small text:
+
+"One-time registration"
+
+Include:
+
+✓ 2-Hour Practical Master Class
+✓ WordPress + AI
+✓ Business Website Creation
+✓ Landing Page Creation
+✓ Hosting Setup
+✓ Form + Email Integration
+✓ Google Sheets Integration
+✓ Tracking Codes
+✓ Hindi/Hinglish Training
+✓ Beginner Friendly
+
+CTA:
+
+"Register Now – ₹399"
+
+Under CTA:
+
+"Secure Payment"
+
+Do NOT create fake countdown timers.
+
+==================================================
+FAQ
+==================================================
+
+Create accordion FAQ.
+
+Questions:
+
+1. Kya mujhe WordPress pehle se aana chahiye?
+Answer:
+No. Complete beginners can join.
+
+2. Kya coding aani chahiye?
+Answer:
+No coding experience is required for this master class.
+
+3. Master class kis language mein hogi?
+Answer:
+Hindi/Hinglish.
+
+4. Master class kitne time ki hogi?
+Answer:
+Approximately 2 hours.
+
+5. Isme kya practical sikhaya jayega?
+Answer:
+Website creation, landing page, hosting, forms, email, Google Sheets and tracking basics.
+
+6. Kya main business website bana sakta hoon?
+Answer:
+Yes, the class demonstrates the practical workflow for creating a business website.
+
+7. Payment kaise karna hai?
+Answer:
+Secure online payment of ₹399.
+
+8. Payment ke baad kya hoga?
+Answer:
+After successful payment, show a confirmation message and registration details/instructions.
+
+9. Kya Google Sheets me meri details save hongi?
+Answer:
+Yes, registration/payment data should be securely recorded in the connected Google Sheet.
+
+==================================================
+LEAD FORM
+==================================================
+
+Create a high-converting registration form.
+
+Headline:
+
+"Reserve Your Seat"
+
+Fields:
+
+Full Name *
+WhatsApp Number *
+Email Address *
+City
+Current Level:
+- Complete Beginner
+- Beginner
+- Intermediate
+
+What do you want to learn?
+- Business Website
+- Landing Page
+- WordPress
+- AI Website Creation
+- Freelancing
+- Digital Marketing
+
+Checkbox:
+"I agree to receive master class related updates on WhatsApp/email."
+
+CTA:
+
+"Continue to Secure Payment – ₹399"
+
+IMPORTANT:
+Do not ask unnecessary questions.
+
+==================================================
+PAYMENT FLOW
+==================================================
+
+Implement a REAL payment flow.
+
+Preferred payment gateway:
+
+RAZORPAY
+
+Price:
+₹399 INR
+
+IMPORTANT SECURITY REQUIREMENTS:
+
+- NEVER expose Razorpay secret key in frontend JavaScript.
+- NEVER hardcode secret credentials in client-side code.
+- Use secure server-side order creation.
+- Use environment variables for API keys/secrets.
+- Verify Razorpay payment signature server-side.
+- Do not mark payment as successful based only on frontend response.
+- Store payment ID/order ID/signature/status.
+
+Environment variables should be configurable, for example:
+
+RAZORPAY_KEY_ID
+RAZORPAY_KEY_SECRET
+GOOGLE_SHEET_WEBHOOK_URL
+
+The frontend should use the public Razorpay key only where appropriate.
+
+==================================================
+GOOGLE SHEETS INTEGRATION
+==================================================
+
+After registration/payment, store lead data in Google Sheets.
+
+Create a clean Google Sheet structure with columns:
+
+Timestamp
+Name
+WhatsApp
+Email
+City
+Experience Level
+Learning Goal
+Amount
+Payment Status
+Razorpay Order ID
+Razorpay Payment ID
+Payment Signature
+Registration Status
+Source
+UTM Source
+UTM Medium
+UTM Campaign
+UTM Content
+UTM Term
+
+IMPORTANT FLOW:
+
+FORM SUBMITTED
+↓
+Lead data captured
+↓
+Razorpay order created
+↓
+User pays ₹399
+↓
+Payment verified server-side
+↓
+Google Sheet updated
+↓
+Registration marked as PAID
+↓
+Success page shown
+
+If payment fails/cancelled:
+
+Payment Status = FAILED / CANCELLED
+
+The lead should still be retained so I can follow up later.
+
+==================================================
+GOOGLE SHEETS BACKEND
+==================================================
+
+If direct Google Sheets API integration is complicated, create a secure Google Apps Script Web App endpoint.
+
+Create the Apps Script code separately.
+
+The Apps Script should:
+
+- Accept POST request
+- Validate required fields
+- Add a new row to Google Sheet
+- Return JSON success response
+- Handle errors
+- Include basic protection/validation
+
+Do not expose Google service-account credentials in frontend.
+
+Make the Google Sheet ID / Web App URL configurable.
+
+==================================================
+PAYMENT SUCCESS PAGE
+==================================================
+
+After verified successful payment show:
+
+"Registration Successful! 🎉"
+
+"You're successfully registered for the WordPress + AI Master Class."
+
+Show:
+
+Name
+Email
+WhatsApp
+Payment ID
+Amount Paid: ₹399
+Registration Status: Confirmed
+
+Add:
+
+"Master Class details will be shared on your registered WhatsApp/email."
+
+Also add CTA:
+
+"Join WhatsApp Updates"
+
+Make WhatsApp link configurable.
+
+==================================================
+PAYMENT FAILURE PAGE
+==================================================
+
+If payment fails:
+
+"Payment Not Completed"
+
+"Your registration details are saved. You can try the payment again."
+
+CTA:
+
+"Retry Payment – ₹399"
+
+Do not create duplicate leads unnecessarily.
+
+==================================================
+TRACKING
+==================================================
+
+Build tracking-ready architecture.
+
+Support:
+
+Google Analytics 4
+Google Tag Manager
+Meta Pixel
+
+Allow tracking IDs to be configured easily.
+
+Track events:
+
+page_view
+view_content
+form_start
+form_submit
+begin_checkout
+purchase
+payment_failed
+whatsapp_click
+cta_click
+
+For purchase event:
+
+value = 399
+currency = INR
+
+IMPORTANT:
+Purchase event should fire ONLY after verified successful payment.
+
+Do not fire fake purchase events when the payment fails.
+
+==================================================
+UTM TRACKING
+==================================================
+
+Capture URL parameters:
+
+utm_source
+utm_medium
+utm_campaign
+utm_content
+utm_term
+
+Store these values with the lead in Google Sheets.
+
+Example:
+
+https://example.com/?utm_source=instagram&utm_medium=paid&utm_campaign=wordpress_masterclass
+
+Keep UTM values stored during the form/payment journey.
+
+==================================================
+STICKY CTA
+==================================================
+
+On mobile and desktop, create a subtle sticky CTA.
+
+Example:
+
+"Join Master Class – ₹399"
+
+Clicking it should scroll to the registration/payment section.
+
+Do not make it annoying.
+
+==================================================
+NAVIGATION
+==================================================
+
+Header:
+
+Laxman Digital Academy logo/text
+
+Navigation:
+
+Home
+What You'll Learn
+Benefits
+Mentor
+Testimonials
+FAQ
+
+Primary CTA:
+
+Join for ₹399
+
+On mobile use a clean hamburger menu.
+
+Header should become sticky after scrolling.
+
+==================================================
+DESIGN SYSTEM
+==================================================
+
+Create a premium design inspired by the attached reference.
+
+Suggested visual direction:
+
+Primary:
+Deep Navy / Dark Blue
+
+Secondary:
+Bright Blue
+
+Accent:
+Yellow/Gold
+
+Background:
+White / Very Light Blue
+
+Use a modern sans-serif font.
+
+Typography should have strong hierarchy.
+
+Hero heading:
+Large and bold
+
+Section headings:
+Strong but clean
+
+Body:
+Highly readable
+
+Use:
+- Rounded cards
+- Soft shadows
+- Subtle gradients
+- Premium iconography
+- Clean line illustrations
+- AI/WordPress related visual elements
+- Micro-interactions
+- Hover effects
+- Smooth scrolling
+
+Do NOT over-animate.
+
+==================================================
+MOBILE FIRST
+==================================================
+
+The landing page MUST be highly responsive.
+
+Test/design for:
+
+Mobile:
+360px
+375px
+390px
+414px
+
+Tablet
+
+Desktop:
+1366px
+1440px
+1920px
+
+On mobile:
+
+- CTA must remain visible
+- Form must be easy to complete
+- Pricing card must fit properly
+- Text must not overflow
+- Buttons must be thumb-friendly
+- No horizontal scrolling
+- Testimonials should become swipeable cards
+- Curriculum cards should stack properly
+
+==================================================
+SEO
+==================================================
+
+Create SEO-friendly structure.
+
+Title:
+
+WordPress + AI Master Class in Hindi | Laxman Digital Academy
+
+Meta description:
+
+Join the practical WordPress + AI Master Class by Laxman Digital Academy. Learn how to create business websites, landing pages, hosting, forms, Google Sheets and tracking in Hindi.
+
+Use:
+
+One H1 only.
+
+Proper H2/H3 hierarchy.
+
+Semantic HTML.
+
+Fast loading.
+
+Optimized images.
+
+Descriptive alt text.
+
+Open Graph metadata.
+
+Favicon.
+
+==================================================
+CONVERSION PSYCHOLOGY
+==================================================
+
+Use AIDA throughout the page.
+
+ATTENTION:
+Strong result-focused hero.
+
+INTEREST:
+Show exactly what students will learn.
+
+DESIRE:
+Show practical outcomes, mentor credibility and real student testimonials.
+
+ACTION:
+Repeated but natural ₹399 registration CTAs.
+
+Use microcopy near CTA:
+
+"Beginner Friendly"
+"Hindi/Hinglish"
+"Secure Payment"
+"₹399 One-Time Registration"
+
+Do NOT use:
+- Fake scarcity
+- Fake countdowns
+- Fake testimonials
+- Fake student numbers
+- Fake reviews
+- Fake guarantees
+- Manipulative dark patterns
+
+==================================================
+FOOTER
+==================================================
+
+Footer branding:
+
+Laxman Digital Academy
+
+"Learn Digital Marketing. Build Skills. Get Clients."
+
+Include:
+
+About
+Contact
+Privacy Policy
+Terms & Conditions
+Refund Policy
+
+Also add contact information as editable placeholders.
+
+==================================================
+ADMIN/CONFIGURATION
+==================================================
+
+Create one centralized configuration file/object where I can easily change:
+
+- Academy name
+- Price
+- Master class date
+- Master class time
+- WhatsApp number
+- Contact email
+- Mentor photo
+- Mentor details
+- Razorpay public key
+- Backend URL
+- Google Sheet endpoint
+- Google Analytics ID
+- Google Tag Manager ID
+- Meta Pixel ID
+- WhatsApp CTA link
+- Testimonials
+- FAQ
+- UTM settings
+
+Do not scatter these values across multiple files.
+
+==================================================
+IMPORTANT DEVELOPMENT REQUIREMENTS
+==================================================
+
+Write clean, production-ready code.
+
+Use reusable components.
+
+Do not create everything in one huge component.
+
+Components should include approximately:
+
+Header
+Hero
+TrustBar
+ProblemSection
+Curriculum
+Outcomes
+BeginnerSection
+Mentor
+Testimonials
+WhyMasterclass
+Pricing
+FAQ
+RegistrationForm
+PaymentSection
+SuccessPage
+FailurePage
+Footer
+
+Keep content separate from components wherever practical.
+
+Add loading states.
+
+Add form validation.
+
+Add proper error messages.
+
+Disable payment button while payment request is processing.
+
+Prevent accidental double submission.
+
+Handle network errors gracefully.
+
+Do not expose secrets.
+
+==================================================
+PAYMENT + GOOGLE SHEET EDGE CASES
+==================================================
+
+Handle:
+
+1. User submits form but does not pay
+→ Save lead as PAYMENT_PENDING
+
+2. Payment succeeds
+→ Verify payment
+→ Update/save PAID
+
+3. Payment fails
+→ Save/update FAILED
+
+4. User closes payment window
+→ Keep lead as PAYMENT_PENDING
+
+5. User retries payment
+→ Create/reuse appropriate order without creating messy duplicate records
+
+6. Google Sheets API temporarily fails
+→ Do not falsely tell user that registration is fully stored if backend failed
+→ Log error and handle retry safely
+
+7. Duplicate payment callback/webhook
+→ Do not create duplicate PAID records
+
+==================================================
+FINAL UX
+==================================================
+
+The page should feel like:
+
+Premium Indian EdTech
++
+Modern AI startup
++
+Professional WordPress training brand
+
+It should NOT feel like a generic AI-generated landing page.
+
+The first screen should make these 5 things immediately clear:
+
+WHAT:
+WordPress + AI Master Class
+
+WHO:
+Beginners, students, freelancers, business owners
+
+RESULT:
+Create website + landing page + hosting + forms + Google Sheets + tracking
+
+LANGUAGE:
+Hindi/Hinglish
+
+PRICE:
+₹399
+
+CTA:
+Join Master Class – ₹399
+
+==================================================
+IMPORTANT FINAL INSTRUCTION
+==================================================
+
+First build the complete landing page UI and functional architecture.
+
+Then verify:
+
+- Responsive layout
+- Form validation
+- Razorpay integration architecture
+- Payment verification
+- Google Sheets integration
+- UTM capture
+- Analytics events
+- Success/failure states
+- Mobile CTA
+- SEO metadata
+- No fake testimonials
+- No fake statistics
+- No exposed secrets
+
+Use the attached reference screenshot as visual inspiration while creating an original Laxman Digital Academy design.
+
+Do not stop at a static mockup.
+Build the actual functional lead + payment + Google Sheets flow.
